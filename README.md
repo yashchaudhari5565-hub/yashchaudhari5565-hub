@@ -1,8 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=200&section=header&text=Yash%20Chaudhari&fontColor=ffffff&fontSize=48&animation=fadeIn" alt="Yash Chaudhari"/>
+<img width="100%" src="./banner.svg" alt="Yash Chaudhari hacker terminal animation"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00FF41&background=0D1117&center=true&vCenter=true&width=600&height=60&lines=%3E+Initializing+profile...;%3E+Access+granted+%E2%9C%94;%3E+Student+%7C+Web+Development+Learner;%3E+Cyber+Security+%7C+Hardware+Enthusiast" alt="Typing animation"/>
+</div>
+
+<div align="center">
+
+<img width="100%" src="./cards.svg" alt="C, Web Development, Cyber Security, Hardware"/>
 
 </div>
 
